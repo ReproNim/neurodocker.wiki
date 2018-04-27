@@ -1,6 +1,5 @@
 Derived from https://github.com/scikit-learn/scikit-learn/wiki/How-to-make-a-release
 
-1. Tag master with x.y.z-branching
 1. Create a new branch x.y.z
 1. Change the version number in `neurodocker/version.py`
 1. Tag x.y.z branch as x.y.z (use `git tag -a`)
