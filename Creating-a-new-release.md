@@ -11,5 +11,6 @@ Follow [PEP 440](https://www.python.org/dev/peps/pep-0440/#public-version-identi
 1. Rebuild the wheel with `python setup.py bdist_wheel`
 1. Upload wheel to PyPi with `twine upload dist/*`
 1. Build new Docker container and upload to DockerHub
+1. Remove the `maint/x.y.z` branch. We won't maintain old version, just release new ones.
 
 Adapted from [scikit-learn's wiki](https://github.com/scikit-learn/scikit-learn/wiki/How-to-make-a-release).
